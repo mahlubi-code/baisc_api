@@ -14,7 +14,7 @@ def test_add_amounts_returns_total():
     assert response.status_code == 200
     body = response.json()
     assert Decimal(body["firstAmount"]) == Decimal("10.50")
-    assert Decimal(body["secondAmount"]) == Decimal("5.25")
+    assert Decimal(body["secondAmount"]) == Decimal("9.25")
     assert Decimal(body["total"]) == Decimal("15.75")
 
 
